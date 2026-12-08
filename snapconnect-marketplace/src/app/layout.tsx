@@ -7,7 +7,7 @@ import { currentUser, homeFor } from "@/lib/session";
 export const metadata = {
   title: {
     default: "SnapConnect – Find the Perfect Photographer for Your Special Moments",
-    template: "%s | SnapConnect",
+    template: "%s | ElysianLense",
   },
   description:
     "Discover talented photographers and videographers for weddings, events, portraits, and more. Compare portfolios and send booking inquiries directly.",
