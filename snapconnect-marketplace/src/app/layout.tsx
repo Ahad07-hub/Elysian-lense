@@ -6,7 +6,7 @@ import { currentUser, homeFor } from "@/lib/session";
 
 export const metadata = {
   title: {
-    default: "SnapConnect – Find the Perfect Photographer for Your Special Moments",
+    default: "ElysianLense – Find the Perfect Photographer for Your Special Moments",
     template: "%s | ElysianLense",
   },
   description:
@@ -28,7 +28,7 @@ export default async function Root({ children }: { children: React.ReactNode }) 
     .select("value")
     .eq("key", "site")
     .maybeSingle();
-  const siteName: string = (site?.value as any)?.name || "SnapConnect";
+  const siteName: string = (site?.value as any)?.name || "ElysianLense";
 
   return (
     <html lang="en">
