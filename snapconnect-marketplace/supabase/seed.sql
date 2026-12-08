@@ -7,6 +7,6 @@ insert into public.cities (name, slug) values
  ('Islamabad','islamabad'),('Rawalpindi','rawalpindi'),('Lahore','lahore'),('Karachi','karachi'),
  ('Peshawar','peshawar'),('Faisalabad','faisalabad'),('Multan','multan') on conflict do nothing;
 insert into public.site_settings (key, value) values
- ('site','{"name":"SnapConnect","contact_email":"hello@example.com"}') on conflict do nothing;
+ ('site','{"name":"ElysianLense","contact_email":"hello@example.com"}') on conflict do nothing;
 -- Make yourself admin after signing up:
 -- update public.users set role = 'admin' where email = 'you@example.com';
